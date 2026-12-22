@@ -1,6 +1,6 @@
 # numradix
 
-[![CI](https://github.com/your-org/numradix/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/numradix/actions/workflows/ci.yml)
+[![CI](https://github.com/clearnature/numradix/actions/workflows/ci.yml/badge.svg)](https://github.com/clearnature/numradix/actions/workflows/ci.yml)
 
 使用 Python 内置 `int` 处理**标准三进制（base 3，数字 0–2）**与**标准十二进制
 （base 12，数字 0–9、A/B）**的零依赖库。

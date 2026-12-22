@@ -43,6 +43,11 @@ dev = [
   "ruff>=0.6",
 ]
 
+[project.urls]
+Homepage = "https://github.com/clearnature/numradix"
+Repository = "https://github.com/clearnature/numradix"
+Issues = "https://github.com/clearnature/numradix/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
